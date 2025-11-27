@@ -1,9 +1,12 @@
 {
-  "name": "mcp-tailwind-gemini",
+  "name": "@iflow-mcp/mcp-tailwind-gemini",
   "version": "1.0.0",
   "description": "Advanced MCP server for Tailwind CSS with Gemini AI integration for intelligent design assistance",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "mcp-tailwind-gemini": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "ts-node --esm src/index.ts",
